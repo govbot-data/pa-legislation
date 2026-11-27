@@ -188,7 +188,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Danielle Friel Otten\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Danielle Friel Otten\"}",
       "organization_id": null
     },
     {
@@ -196,7 +196,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Chris Pielli\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Chris Pielli\"}",
       "organization_id": null
     },
     {
@@ -204,7 +204,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -212,7 +212,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Christopher Rabb\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Christopher Rabb\"}",
       "organization_id": null
     },
     {
@@ -220,7 +220,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarah Probst\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarah Probst\"}",
       "organization_id": null
     },
     {
@@ -228,7 +228,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jose Giral\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jose Giral\"}",
       "organization_id": null
     },
     {
@@ -236,7 +236,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Malcolm Kenyatta\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Malcolm Kenyatta\"}",
       "organization_id": null
     },
     {
@@ -244,7 +244,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Benjamin Sanchez\"}",
       "organization_id": null
     },
     {
@@ -252,7 +252,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mary Jo Daley\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mary Jo Daley\"}",
       "organization_id": null
     },
     {
@@ -260,7 +260,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"G. Roni Green\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G. Roni Green\"}",
       "organization_id": null
     },
     {
@@ -268,7 +268,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Maureen Madden\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Maureen Madden\"}",
       "organization_id": null
     },
     {
@@ -276,7 +276,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Melissa Cerrato\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Melissa Cerrato\"}",
       "organization_id": null
     },
     {
@@ -284,7 +284,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Webster\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Webster\"}",
       "organization_id": null
     }
   ],
@@ -353,7 +353,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB0681P1882.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB0681P1882.pdf",
           "media_type": "application/pdf"
         }
       ],

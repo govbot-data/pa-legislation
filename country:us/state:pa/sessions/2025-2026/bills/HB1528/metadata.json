@@ -477,6 +477,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Dave Madsen\"}",
       "organization_id": null
+    },
+    {
+      "name": "Charity Krupa",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Charity Krupa\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -525,7 +533,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB1528P2621.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB1528P2621.pdf",
           "media_type": "application/pdf"
         }
       ],

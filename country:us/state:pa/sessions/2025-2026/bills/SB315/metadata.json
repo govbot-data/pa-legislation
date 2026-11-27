@@ -360,7 +360,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lynda Schlegel Culver\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lynda Schlegel Culver\"}",
       "organization_id": null
     },
     {
@@ -368,7 +368,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Rosemary Brown\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rosemary Brown\"}",
       "organization_id": null
     },
     {
@@ -376,7 +376,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tracy Pennycuick\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Tracy Pennycuick\"}",
       "organization_id": null
     },
     {
@@ -384,7 +384,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Wayne Fontana\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Wayne Fontana\"}",
       "organization_id": null
     },
     {
@@ -392,7 +392,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jay Costa\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Jay Costa\"}",
       "organization_id": null
     },
     {
@@ -400,7 +400,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Christine Tartaglione\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Christine Tartaglione\"}",
       "organization_id": null
     },
     {
@@ -408,7 +408,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Patrick Stefano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Patrick Stefano\"}",
       "organization_id": null
     },
     {
@@ -416,7 +416,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Judith Schwank\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Judith Schwank\"}",
       "organization_id": null
     },
     {
@@ -424,7 +424,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Cris Dush\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Cris Dush\"}",
       "organization_id": null
     },
     {
@@ -432,7 +432,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lindsey Williams\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lindsey Williams\"}",
       "organization_id": null
     },
     {
@@ -440,7 +440,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Frank Farry\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Frank Farry\"}",
       "organization_id": null
     },
     {
@@ -448,7 +448,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"James Malone\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"James Malone\"}",
       "organization_id": null
     }
   ],
@@ -536,15 +536,15 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0315P1310.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0315P1310.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0315P1226.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0315P1226.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0315P0249.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0315P0249.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -555,7 +555,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0315P0249.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0315P0249.pdf",
           "media_type": "application/pdf"
         }
       ],

@@ -132,6 +132,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"Dane Watro\"}",
       "organization_id": null
+    },
+    {
+      "name": "Josh Bashline",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Bashline\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Abby Major",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Abby Major\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

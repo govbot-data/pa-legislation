@@ -119,7 +119,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisa Boscola\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lisa Boscola\"}",
       "organization_id": null
     },
     {
@@ -127,7 +127,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Wayne Fontana\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Wayne Fontana\"}",
       "organization_id": null
     },
     {
@@ -135,7 +135,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tracy Pennycuick\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Tracy Pennycuick\"}",
       "organization_id": null
     }
   ],
@@ -166,7 +166,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0154P0104.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0154P0104.pdf",
           "media_type": "application/pdf"
         }
       ],

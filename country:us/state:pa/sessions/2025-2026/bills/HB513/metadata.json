@@ -302,7 +302,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eric Davanzo\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Eric Davanzo\"}",
       "organization_id": null
     },
     {
@@ -310,7 +310,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"R. Lee James\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"R. Lee James\"}",
       "organization_id": null
     },
     {
@@ -318,7 +318,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nikki Rivera\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nikki Rivera\"}",
       "organization_id": null
     },
     {
@@ -326,7 +326,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jeremy Shaffer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeremy Shaffer\"}",
       "organization_id": null
     }
   ],

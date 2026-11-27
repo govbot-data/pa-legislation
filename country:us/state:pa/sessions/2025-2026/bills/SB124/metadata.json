@@ -71,7 +71,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lynda Schlegel Culver\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lynda Schlegel Culver\"}",
       "organization_id": null
     },
     {
@@ -79,7 +79,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lindsey Williams\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lindsey Williams\"}",
       "organization_id": null
     },
     {
@@ -87,7 +87,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Doug Mastriano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Doug Mastriano\"}",
       "organization_id": null
     },
     {
@@ -95,7 +95,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Wayne Fontana\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Wayne Fontana\"}",
       "organization_id": null
     },
     {
@@ -103,7 +103,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Rosemary Brown\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rosemary Brown\"}",
       "organization_id": null
     },
     {
@@ -111,7 +111,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"John Kane\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"John Kane\"}",
       "organization_id": null
     },
     {
@@ -119,7 +119,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Judith Schwank\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Judith Schwank\"}",
       "organization_id": null
     },
     {
@@ -127,7 +127,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jay Costa\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Jay Costa\"}",
       "organization_id": null
     },
     {
@@ -135,7 +135,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Judy Ward\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Judy Ward\"}",
       "organization_id": null
     },
     {
@@ -143,7 +143,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Timothy Kearney\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Timothy Kearney\"}",
       "organization_id": null
     },
     {
@@ -151,7 +151,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nick Miller\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Miller\"}",
       "organization_id": null
     },
     {
@@ -159,7 +159,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Picozzi\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Joe Picozzi\"}",
       "organization_id": null
     }
   ],

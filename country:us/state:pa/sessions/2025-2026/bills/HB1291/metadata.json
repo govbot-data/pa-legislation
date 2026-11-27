@@ -283,6 +283,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Scott Barger\"}",
       "organization_id": null
+    },
+    {
+      "name": "Anthony Bellmon",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anthony Bellmon\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

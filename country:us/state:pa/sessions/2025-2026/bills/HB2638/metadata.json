@@ -116,6 +116,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"David Zimmerman\"}",
       "organization_id": null
+    },
+    {
+      "name": "Russ Diamond",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Russ Diamond\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

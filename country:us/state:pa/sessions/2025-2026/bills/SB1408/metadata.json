@@ -96,7 +96,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tracy Pennycuick\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Tracy Pennycuick\"}",
       "organization_id": null
     },
     {
@@ -104,7 +104,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"James Malone\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"James Malone\"}",
       "organization_id": null
     },
     {
@@ -112,7 +112,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Rosemary Brown\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rosemary Brown\"}",
       "organization_id": null
     },
     {
@@ -120,7 +120,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Elder Vogel\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Elder Vogel\"}",
       "organization_id": null
     }
   ],

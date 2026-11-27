@@ -76,6 +76,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Stephenie Scialabba\"}",
       "organization_id": null
+    },
+    {
+      "name": "Chad Reichard",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chad Reichard\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Brenda Pugh\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brenda Pugh\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"R. Lee James\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"R. Lee James\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jack Rader\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jack Rader\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nikki Rivera\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nikki Rivera\"}",
       "organization_id": null
     },
     {
@@ -66,7 +66,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Marc Anderson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Marc Anderson\"}",
       "organization_id": null
     },
     {
@@ -74,7 +74,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lisa Borowski\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Lisa Borowski\"}",
       "organization_id": null
     }
   ],

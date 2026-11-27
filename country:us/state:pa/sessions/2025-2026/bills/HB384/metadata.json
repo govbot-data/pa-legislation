@@ -68,7 +68,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jason Ortitay\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jason Ortitay\"}",
       "organization_id": null
     },
     {
@@ -76,7 +76,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarik Khan\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarik Khan\"}",
       "organization_id": null
     },
     {
@@ -84,7 +84,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Rowe\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Rowe\"}",
       "organization_id": null
     }
   ],

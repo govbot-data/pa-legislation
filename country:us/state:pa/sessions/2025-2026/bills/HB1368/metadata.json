@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Craig Staats\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Craig Staats\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarah Probst\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarah Probst\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Milou Mackenzie\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Milou Mackenzie\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Aaron Bernstine\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Aaron Bernstine\"}",
       "organization_id": null
     },
     {
@@ -66,7 +66,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Rob Kauffman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Rob Kauffman\"}",
       "organization_id": null
     },
     {
@@ -74,7 +74,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joanne Stehr\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joanne Stehr\"}",
       "organization_id": null
     },
     {
@@ -82,7 +82,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Gary Day\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Gary Day\"}",
       "organization_id": null
     },
     {
@@ -90,7 +90,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Delloso\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Delloso\"}",
       "organization_id": null
     }
   ],

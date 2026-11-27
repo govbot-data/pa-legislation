@@ -265,6 +265,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Dan Williams\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jamie Flick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jamie Flick\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -313,7 +321,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB2650P3683.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB2650P3683.pdf",
           "media_type": "application/pdf"
         }
       ],

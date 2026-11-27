@@ -119,7 +119,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gene Yaw\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Gene Yaw\"}",
       "organization_id": null
     },
     {
@@ -127,7 +127,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Camera Bartolotta\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Camera Bartolotta\"}",
       "organization_id": null
     },
     {
@@ -135,7 +135,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Daniel Laughlin\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Daniel Laughlin\"}",
       "organization_id": null
     },
     {
@@ -143,7 +143,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Patrick Stefano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Patrick Stefano\"}",
       "organization_id": null
     },
     {
@@ -151,7 +151,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Scott Hutchinson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Hutchinson\"}",
       "organization_id": null
     },
     {
@@ -159,7 +159,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Doug Mastriano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Doug Mastriano\"}",
       "organization_id": null
     },
     {
@@ -167,7 +167,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Cris Dush\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Cris Dush\"}",
       "organization_id": null
     }
   ],
@@ -198,7 +198,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0712P0726.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0712P0726.pdf",
           "media_type": "application/pdf"
         }
       ],

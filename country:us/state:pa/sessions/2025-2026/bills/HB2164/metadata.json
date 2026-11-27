@@ -276,6 +276,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Anthony Bellmon\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jim Prokopiak",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Prokopiak\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

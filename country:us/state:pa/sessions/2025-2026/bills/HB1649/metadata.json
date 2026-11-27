@@ -126,14 +126,6 @@
       "organization_id": null
     },
     {
-      "name": "Doyle Heffley",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Doyle Heffley\"}",
-      "organization_id": null
-    },
-    {
       "name": "Dane Watro",
       "classification": "cosponsor",
       "entity_type": "person",

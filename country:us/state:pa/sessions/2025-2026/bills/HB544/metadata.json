@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Steven Mentzer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Steven Mentzer\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Brad Roae\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brad Roae\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"R. Lee James\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"R. Lee James\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jeremy Shaffer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeremy Shaffer\"}",
       "organization_id": null
     },
     {
@@ -66,7 +66,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lindsay Powell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Lindsay Powell\"}",
       "organization_id": null
     },
     {
@@ -74,7 +74,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Paul Friel\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Paul Friel\"}",
       "organization_id": null
     }
   ],

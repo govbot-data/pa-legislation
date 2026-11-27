@@ -133,7 +133,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Frank Farry\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Frank Farry\"}",
       "organization_id": null
     },
     {
@@ -141,7 +141,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tracy Pennycuick\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Tracy Pennycuick\"}",
       "organization_id": null
     },
     {
@@ -149,7 +149,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Wayne Fontana\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Wayne Fontana\"}",
       "organization_id": null
     },
     {
@@ -157,7 +157,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Daniel Laughlin\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Daniel Laughlin\"}",
       "organization_id": null
     },
     {
@@ -165,7 +165,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Christine Tartaglione\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Christine Tartaglione\"}",
       "organization_id": null
     },
     {
@@ -173,7 +173,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Timothy Kearney\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Timothy Kearney\"}",
       "organization_id": null
     },
     {
@@ -181,7 +181,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Patrick Stefano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Patrick Stefano\"}",
       "organization_id": null
     },
     {
@@ -189,7 +189,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nick Pisciottano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Pisciottano\"}",
       "organization_id": null
     },
     {
@@ -197,7 +197,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Maria Collett\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Maria Collett\"}",
       "organization_id": null
     }
   ],

@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jamie Walsh\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jamie Walsh\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Milou Mackenzie\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Milou Mackenzie\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jacob Banta\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jacob Banta\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Scott Barger\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Scott Barger\"}",
       "organization_id": null
     }
   ],

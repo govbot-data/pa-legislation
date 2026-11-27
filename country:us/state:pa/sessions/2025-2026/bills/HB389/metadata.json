@@ -236,6 +236,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Gina Curry\"}",
       "organization_id": null
+    },
+    {
+      "name": "Lisa Borowski",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Borowski\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

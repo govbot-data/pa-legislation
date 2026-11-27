@@ -139,7 +139,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Alec Ryncavage\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Alec Ryncavage\"}",
       "organization_id": null
     },
     {
@@ -147,7 +147,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Abby Major\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Abby Major\"}",
       "organization_id": null
     },
     {
@@ -155,7 +155,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Michael Stender\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Michael Stender\"}",
       "organization_id": null
     },
     {
@@ -163,7 +163,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tina Pickett\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tina Pickett\"}",
       "organization_id": null
     },
     {
@@ -171,7 +171,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jonathan Fritz\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jonathan Fritz\"}",
       "organization_id": null
     },
     {
@@ -179,7 +179,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lisa Borowski\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Lisa Borowski\"}",
       "organization_id": null
     },
     {
@@ -187,7 +187,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tim Twardzik\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tim Twardzik\"}",
       "organization_id": null
     },
     {
@@ -195,7 +195,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Keith Greiner\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Keith Greiner\"}",
       "organization_id": null
     },
     {
@@ -203,7 +203,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jill Cooper\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jill Cooper\"}",
       "organization_id": null
     },
     {
@@ -211,7 +211,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dane Watro\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dane Watro\"}",
       "organization_id": null
     },
     {
@@ -219,7 +219,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Valerie Gaydos\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Valerie Gaydos\"}",
       "organization_id": null
     },
     {
@@ -227,7 +227,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ed Neilson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ed Neilson\"}",
       "organization_id": null
     },
     {
@@ -235,7 +235,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Brenda Pugh\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brenda Pugh\"}",
       "organization_id": null
     },
     {
@@ -243,7 +243,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jamie Flick\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jamie Flick\"}",
       "organization_id": null
     },
     {
@@ -251,7 +251,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Mcandrew\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Mcandrew\"}",
       "organization_id": null
     },
     {
@@ -259,7 +259,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kyle Mullins\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kyle Mullins\"}",
       "organization_id": null
     },
     {
@@ -267,7 +267,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mandy Steele\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mandy Steele\"}",
       "organization_id": null
     },
     {
@@ -275,7 +275,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarah Probst\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarah Probst\"}",
       "organization_id": null
     },
     {
@@ -283,7 +283,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Steven Malagari\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Steven Malagari\"}",
       "organization_id": null
     },
     {
@@ -291,7 +291,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kristin Marcell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kristin Marcell\"}",
       "organization_id": null
     },
     {
@@ -299,7 +299,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Ciresi\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Ciresi\"}",
       "organization_id": null
     },
     {
@@ -307,7 +307,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mary Jo Daley\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mary Jo Daley\"}",
       "organization_id": null
     }
   ],
@@ -338,7 +338,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB0825P0852.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB0825P0852.pdf",
           "media_type": "application/pdf"
         }
       ],

@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Gene Yaw\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Gene Yaw\"}",
       "organization_id": null
     }
   ],

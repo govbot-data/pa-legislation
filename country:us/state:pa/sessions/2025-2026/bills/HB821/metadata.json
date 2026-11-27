@@ -196,6 +196,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Tina Davis\"}",
       "organization_id": null
+    },
+    {
+      "name": "Dan Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dan Williams\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

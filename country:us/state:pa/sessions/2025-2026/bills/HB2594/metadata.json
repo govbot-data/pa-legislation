@@ -132,6 +132,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"David Zimmerman\"}",
       "organization_id": null
+    },
+    {
+      "name": "Scott Barger",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott Barger\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

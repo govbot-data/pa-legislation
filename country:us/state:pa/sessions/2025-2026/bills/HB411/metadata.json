@@ -606,6 +606,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Brandon Markosek\"}",
       "organization_id": null
+    },
+    {
+      "name": "Thomas Kutz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas Kutz\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -654,7 +662,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB0411P0985.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB0411P0985.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -665,7 +673,7 @@
       "note": "Actuarial Note PN0985",
       "links": [
         {
-          "url": "http://www.ifo.state.pa.us/Resources/Documents/Actuarial/ANOTE_HB411_PN985.pdf",
+          "url": "https://www.ifo.state.pa.us/Resources/Documents/Actuarial/ANOTE_HB411_PN985.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -676,7 +684,7 @@
       "note": "Actuarial Note PN0383",
       "links": [
         {
-          "url": "http://www.ifo.state.pa.us/Resources/Documents/Actuarial/ANOTE_HB411_PN383.pdf",
+          "url": "https://www.ifo.state.pa.us/Resources/Documents/Actuarial/ANOTE_HB411_PN383.pdf",
           "media_type": "application/pdf"
         }
       ],

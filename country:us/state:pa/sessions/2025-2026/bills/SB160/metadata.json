@@ -395,7 +395,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Scott Martin\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Martin\"}",
       "organization_id": null
     }
   ],
@@ -483,15 +483,15 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0160P1309.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0160P1309.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0160P0529.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0160P0529.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0160P1225.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0160P1225.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -502,11 +502,11 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0160P1258.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0160P1258.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0160P0529.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0160P0529.pdf",
           "media_type": "application/pdf"
         }
       ],

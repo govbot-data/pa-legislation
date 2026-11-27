@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Josh Bashline\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Josh Bashline\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Bud Cook\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Bud Cook\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tim Twardzik\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tim Twardzik\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jeremy Shaffer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeremy Shaffer\"}",
       "organization_id": null
     },
     {
@@ -66,7 +66,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jack Rader\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jack Rader\"}",
       "organization_id": null
     },
     {
@@ -74,7 +74,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Marc Anderson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Marc Anderson\"}",
       "organization_id": null
     },
     {
@@ -82,7 +82,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jamie Flick\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jamie Flick\"}",
       "organization_id": null
     },
     {
@@ -90,7 +90,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Keith Harris\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Keith Harris\"}",
       "organization_id": null
     },
     {
@@ -98,7 +98,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarik Khan\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarik Khan\"}",
       "organization_id": null
     },
     {
@@ -106,7 +106,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Rowe\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Rowe\"}",
       "organization_id": null
     }
   ],

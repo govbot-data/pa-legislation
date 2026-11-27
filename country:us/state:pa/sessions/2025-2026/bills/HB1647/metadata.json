@@ -92,6 +92,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Charity Krupa\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jennifer O'Mara",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jennifer O'Mara\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

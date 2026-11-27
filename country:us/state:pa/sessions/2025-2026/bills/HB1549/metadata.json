@@ -143,7 +143,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jason Dawkins\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jason Dawkins\"}",
       "organization_id": null
     },
     {
@@ -151,7 +151,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarik Khan\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarik Khan\"}",
       "organization_id": null
     },
     {
@@ -159,7 +159,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Paul Takac\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Paul Takac\"}",
       "organization_id": null
     },
     {
@@ -167,7 +167,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dan Frankel\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dan Frankel\"}",
       "organization_id": null
     }
   ],
@@ -217,7 +217,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB1549P1881.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB1549P1881.pdf",
           "media_type": "application/pdf"
         }
       ],

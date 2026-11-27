@@ -286,7 +286,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Christine Tartaglione\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Christine Tartaglione\"}",
       "organization_id": null
     },
     {
@@ -294,7 +294,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Devlin Robinson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Devlin Robinson\"}",
       "organization_id": null
     },
     {
@@ -302,7 +302,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"John Kane\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"John Kane\"}",
       "organization_id": null
     },
     {
@@ -310,7 +310,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Art Haywood\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Art Haywood\"}",
       "organization_id": null
     },
     {
@@ -318,7 +318,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Timothy Kearney\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Timothy Kearney\"}",
       "organization_id": null
     },
     {
@@ -326,7 +326,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nikil Saval\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nikil Saval\"}",
       "organization_id": null
     },
     {
@@ -334,7 +334,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Amanda Cappelletti\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Amanda Cappelletti\"}",
       "organization_id": null
     },
     {
@@ -342,7 +342,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jay Costa\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Jay Costa\"}",
       "organization_id": null
     },
     {
@@ -350,7 +350,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nick Miller\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Miller\"}",
       "organization_id": null
     }
   ],
@@ -381,7 +381,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0867P0968.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0867P0968.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -392,7 +392,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0867P0968.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0867P0968.pdf",
           "media_type": "application/pdf"
         }
       ],

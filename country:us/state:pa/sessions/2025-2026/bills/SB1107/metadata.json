@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jay Costa\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Jay Costa\"}",
       "organization_id": null
     }
   ],

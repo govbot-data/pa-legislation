@@ -83,7 +83,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Doug Mastriano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Doug Mastriano\"}",
       "organization_id": null
     },
     {
@@ -91,7 +91,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lynda Schlegel Culver\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lynda Schlegel Culver\"}",
       "organization_id": null
     },
     {
@@ -99,7 +99,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nick Pisciottano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Pisciottano\"}",
       "organization_id": null
     },
     {
@@ -107,7 +107,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Patrick Stefano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Patrick Stefano\"}",
       "organization_id": null
     }
   ],

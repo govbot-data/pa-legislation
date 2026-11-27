@@ -108,6 +108,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Lindsey Williams\"}",
       "organization_id": null
+    },
+    {
+      "name": "Sharif Street",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sharif Street\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

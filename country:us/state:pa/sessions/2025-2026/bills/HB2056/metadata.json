@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Seth Grove\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Seth Grove\"}",
       "organization_id": null
     }
   ],

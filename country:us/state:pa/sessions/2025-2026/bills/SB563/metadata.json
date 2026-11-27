@@ -148,6 +148,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Marty Flynn\"}",
       "organization_id": null
+    },
+    {
+      "name": "Amanda Cappelletti",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Amanda Cappelletti\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

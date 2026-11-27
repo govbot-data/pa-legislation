@@ -116,6 +116,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Steven Santarsiero\"}",
       "organization_id": null
+    },
+    {
+      "name": "Lindsey Williams",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lindsey Williams\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

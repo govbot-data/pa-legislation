@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisa Boscola\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lisa Boscola\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dawn Keefer\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Dawn Keefer\"}",
       "organization_id": null
     }
   ],

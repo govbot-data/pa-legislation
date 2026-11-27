@@ -132,6 +132,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Judith Schwank\"}",
       "organization_id": null
+    },
+    {
+      "name": "Greg Rothman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Greg Rothman\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

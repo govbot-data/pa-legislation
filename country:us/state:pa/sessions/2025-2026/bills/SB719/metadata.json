@@ -267,7 +267,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Scott Hutchinson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Hutchinson\"}",
       "organization_id": null
     },
     {
@@ -275,7 +275,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nick Pisciottano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Pisciottano\"}",
       "organization_id": null
     },
     {
@@ -283,7 +283,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kristin Phillips-Hill\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Kristin Phillips-Hill\"}",
       "organization_id": null
     },
     {
@@ -291,7 +291,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Wayne Fontana\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Wayne Fontana\"}",
       "organization_id": null
     },
     {
@@ -299,7 +299,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jay Costa\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Jay Costa\"}",
       "organization_id": null
     },
     {
@@ -307,7 +307,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lisa Baker\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lisa Baker\"}",
       "organization_id": null
     },
     {
@@ -315,7 +315,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Patty Kim\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Patty Kim\"}",
       "organization_id": null
     },
     {
@@ -323,7 +323,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Frank Farry\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Frank Farry\"}",
       "organization_id": null
     },
     {
@@ -331,7 +331,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nick Miller\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Miller\"}",
       "organization_id": null
     },
     {
@@ -339,7 +339,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Greg Rothman\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Greg Rothman\"}",
       "organization_id": null
     },
     {
@@ -347,7 +347,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"James Malone\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"James Malone\"}",
       "organization_id": null
     }
   ],
@@ -397,7 +397,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0719P0862.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0719P0862.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -408,7 +408,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0719P0862.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0719P0862.pdf",
           "media_type": "application/pdf"
         }
       ],

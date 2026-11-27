@@ -497,18 +497,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0246P1030.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Senate Fiscal Note",
-      "links": [
-        {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0246P0752.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0246P1030.pdf",
           "media_type": "application/pdf"
         }
       ],

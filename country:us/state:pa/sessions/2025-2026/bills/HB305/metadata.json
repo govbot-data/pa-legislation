@@ -278,6 +278,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Joseph Hohenstein\"}",
       "organization_id": null
+    },
+    {
+      "name": "Tim Brennan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tim Brennan\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

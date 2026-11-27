@@ -76,6 +76,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Scott Barger\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jill Cooper",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jill Cooper\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

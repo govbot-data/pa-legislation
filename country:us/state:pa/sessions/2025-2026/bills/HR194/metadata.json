@@ -362,6 +362,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Tarah Probst\"}",
       "organization_id": null
+    },
+    {
+      "name": "Andrew Kuzma",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrew Kuzma\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

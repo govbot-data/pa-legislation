@@ -382,6 +382,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Abigail Salisbury\"}",
       "organization_id": null
+    },
+    {
+      "name": "Chris Pielli",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Pielli\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -430,7 +438,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB2150P3029.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB2150P3029.pdf",
           "media_type": "application/pdf"
         }
       ],

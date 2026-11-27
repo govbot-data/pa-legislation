@@ -188,6 +188,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Tina Davis\"}",
       "organization_id": null
+    },
+    {
+      "name": "Kyle Donahue",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kyle Donahue\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

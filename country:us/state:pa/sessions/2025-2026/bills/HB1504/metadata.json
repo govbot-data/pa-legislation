@@ -76,6 +76,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Nikki Rivera\"}",
       "organization_id": null
+    },
+    {
+      "name": "Mark Gillen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Gillen\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

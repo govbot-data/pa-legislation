@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marci Mustello\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Marci Mustello\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Andrea Verobish\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Andrea Verobish\"}",
       "organization_id": null
     }
   ],

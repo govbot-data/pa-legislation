@@ -243,7 +243,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jordan Harris\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jordan Harris\"}",
       "organization_id": null
     },
     {
@@ -251,7 +251,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Steven Malagari\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Steven Malagari\"}",
       "organization_id": null
     }
   ],
@@ -301,11 +301,11 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB1421P2589.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB1421P2589.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB1421P1645.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB1421P1645.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -316,7 +316,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/HB1421P2589.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/HB1421P2589.pdf",
           "media_type": "application/pdf"
         }
       ],

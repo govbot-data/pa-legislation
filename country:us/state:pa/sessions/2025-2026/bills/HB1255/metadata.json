@@ -420,6 +420,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Greg Scott\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jen Mazzocco",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jen Mazzocco\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

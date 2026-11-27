@@ -68,7 +68,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Clint Owlett\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Clint Owlett\"}",
       "organization_id": null
     }
   ],

@@ -300,6 +300,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Melissa Shusterman\"}",
       "organization_id": null
+    },
+    {
+      "name": "Heather Boyd",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Heather Boyd\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

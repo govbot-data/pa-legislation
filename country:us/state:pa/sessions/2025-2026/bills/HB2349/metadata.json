@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jason Ortitay\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jason Ortitay\"}",
       "organization_id": null
     }
   ],

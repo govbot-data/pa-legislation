@@ -102,7 +102,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jordan Harris\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jordan Harris\"}",
       "organization_id": null
     }
   ],

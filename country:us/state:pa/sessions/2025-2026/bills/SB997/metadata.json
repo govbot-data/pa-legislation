@@ -277,7 +277,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Marty Flynn\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Marty Flynn\"}",
       "organization_id": null
     }
   ],
@@ -327,7 +327,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0997P1163.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0997P1163.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -338,7 +338,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0997P1271.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0997P1271.pdf",
           "media_type": "application/pdf"
         }
       ],

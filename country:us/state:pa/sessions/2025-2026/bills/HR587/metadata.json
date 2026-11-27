@@ -140,6 +140,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Justin Fleming\"}",
       "organization_id": null
+    },
+    {
+      "name": "Joe Ciresi",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Ciresi\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

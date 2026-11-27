@@ -132,6 +132,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"John Lawrence\"}",
       "organization_id": null
+    },
+    {
+      "name": "Gary Day",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gary Day\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jamie Flick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jamie Flick\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

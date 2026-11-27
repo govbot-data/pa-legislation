@@ -68,14 +68,6 @@
       "primary": false,
       "person_id": "~{\"name\": \"Nikil Saval\"}",
       "organization_id": null
-    },
-    {
-      "name": "Katie Muth",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Katie Muth\"}",
-      "organization_id": null
     }
   ],
   "related_bills": [],

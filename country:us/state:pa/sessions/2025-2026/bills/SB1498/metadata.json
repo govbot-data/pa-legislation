@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Chris Gebhard\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Chris Gebhard\"}",
       "organization_id": null
     }
   ],

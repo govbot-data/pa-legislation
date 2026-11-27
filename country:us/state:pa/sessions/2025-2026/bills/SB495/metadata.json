@@ -132,6 +132,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Nick Pisciottano\"}",
       "organization_id": null
+    },
+    {
+      "name": "Maria Collett",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Maria Collett\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

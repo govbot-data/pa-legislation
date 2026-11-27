@@ -286,6 +286,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jacklyn Rusnock\"}",
       "organization_id": null
+    },
+    {
+      "name": "Anthony Bellmon",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anthony Bellmon\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -334,7 +342,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB2210P3054.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB2210P3054.pdf",
           "media_type": "application/pdf"
         }
       ],

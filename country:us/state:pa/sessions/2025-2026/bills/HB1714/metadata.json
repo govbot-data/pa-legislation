@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Paul Friel\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Paul Friel\"}",
       "organization_id": null
     }
   ],

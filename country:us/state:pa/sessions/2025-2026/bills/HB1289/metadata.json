@@ -454,6 +454,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Craig Williams\"}",
       "organization_id": null
+    },
+    {
+      "name": "Thomas Kutz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas Kutz\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -483,7 +491,7 @@
       "note": "Actuarial Note PN1470",
       "links": [
         {
-          "url": "http://www.ifo.state.pa.us/Resources/Documents/Actuarial/ANOTE_HB1289_PN1470.pdf",
+          "url": "https://www.ifo.state.pa.us/Resources/Documents/Actuarial/ANOTE_HB1289_PN1470.pdf",
           "media_type": "application/pdf"
         }
       ],

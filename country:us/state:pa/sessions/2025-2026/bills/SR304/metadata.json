@@ -45,7 +45,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Kim Ward\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Kim Ward\"}",
       "organization_id": null
     }
   ],

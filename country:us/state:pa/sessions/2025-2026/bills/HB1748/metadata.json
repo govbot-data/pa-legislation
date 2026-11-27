@@ -132,6 +132,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Gina Curry\"}",
       "organization_id": null
+    },
+    {
+      "name": "Ismail Smith-Wade-El",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ismail Smith-Wade-El\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

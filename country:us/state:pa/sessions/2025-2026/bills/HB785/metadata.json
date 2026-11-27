@@ -212,6 +212,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Ben Waxman\"}",
       "organization_id": null
+    },
+    {
+      "name": "Kyle Mullins",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kyle Mullins\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

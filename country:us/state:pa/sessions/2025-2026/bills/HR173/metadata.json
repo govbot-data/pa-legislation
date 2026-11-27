@@ -346,6 +346,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Melissa Cerrato\"}",
       "organization_id": null
+    },
+    {
+      "name": "Gina Curry",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gina Curry\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

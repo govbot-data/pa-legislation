@@ -264,7 +264,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jordan Harris\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jordan Harris\"}",
       "organization_id": null
     },
     {
@@ -272,7 +272,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarik Khan\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarik Khan\"}",
       "organization_id": null
     }
   ],
@@ -303,7 +303,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB1338P1636.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB1338P1636.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -314,7 +314,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/HB1338P1636.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/HB1338P1636.pdf",
           "media_type": "application/pdf"
         }
       ],

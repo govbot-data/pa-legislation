@@ -196,6 +196,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Aerion Abney\"}",
       "organization_id": null
+    },
+    {
+      "name": "Tarah Probst",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tarah Probst\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

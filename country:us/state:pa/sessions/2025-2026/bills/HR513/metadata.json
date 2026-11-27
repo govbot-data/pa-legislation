@@ -220,6 +220,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Steven Malagari\"}",
       "organization_id": null
+    },
+    {
+      "name": "Robert Merski",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert Merski\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

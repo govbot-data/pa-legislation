@@ -116,6 +116,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jill Cooper\"}",
       "organization_id": null
+    },
+    {
+      "name": "Milou Mackenzie",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Milou Mackenzie\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

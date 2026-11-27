@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Timothy Bonner\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Timothy Bonner\"}",
       "organization_id": null
     }
   ],

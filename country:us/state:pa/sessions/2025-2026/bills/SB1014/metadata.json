@@ -280,20 +280,14 @@
       "classification": [
         "executive-signature"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-29T11:54:18Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Act No. 117 of 2026",
       "date": "2026-10-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-29T11:54:18Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [

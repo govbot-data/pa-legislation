@@ -132,6 +132,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Doug Mastriano\"}",
       "organization_id": null
+    },
+    {
+      "name": "Joe Picozzi",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Picozzi\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

@@ -212,6 +212,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jamie Walsh\"}",
       "organization_id": null
+    },
+    {
+      "name": "Abby Major",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Abby Major\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

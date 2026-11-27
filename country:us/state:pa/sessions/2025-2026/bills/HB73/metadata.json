@@ -164,6 +164,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jim Rigby\"}",
       "organization_id": null
+    },
+    {
+      "name": "Josh Bashline",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Josh Bashline\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

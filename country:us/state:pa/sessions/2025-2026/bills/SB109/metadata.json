@@ -266,7 +266,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Daniel Laughlin\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Daniel Laughlin\"}",
       "organization_id": null
     }
   ],
@@ -297,7 +297,7 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/SB0109P0062.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/SB0109P0062.pdf",
           "media_type": "application/pdf"
         }
       ],
@@ -308,7 +308,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0109P0062.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0109P0062.pdf",
           "media_type": "application/pdf"
         }
       ],

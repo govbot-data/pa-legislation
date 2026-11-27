@@ -175,7 +175,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jordan Harris\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jordan Harris\"}",
       "organization_id": null
     }
   ],
@@ -244,11 +244,11 @@
       "note": "House Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB1331P2389.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB1331P2389.pdf",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/FN/2025/0/HB1331P1945.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB1331P1945.pdf",
           "media_type": "application/pdf"
         }
       ],

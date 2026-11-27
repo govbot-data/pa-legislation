@@ -180,6 +180,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Mandy Steele\"}",
       "organization_id": null
+    },
+    {
+      "name": "Steve Samuelson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steve Samuelson\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

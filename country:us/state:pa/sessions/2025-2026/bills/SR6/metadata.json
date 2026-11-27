@@ -46,7 +46,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Katie Muth\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Katie Muth\"}",
       "organization_id": null
     }
   ],

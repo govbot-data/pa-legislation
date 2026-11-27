@@ -108,6 +108,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"John Inglis Iii\"}",
       "organization_id": null
+    },
+    {
+      "name": "Elizabeth Fiedler",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Elizabeth Fiedler\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

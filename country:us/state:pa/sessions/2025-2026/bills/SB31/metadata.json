@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Anthony Williams\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Anthony Williams\"}",
       "organization_id": null
     }
   ],

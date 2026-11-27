@@ -332,6 +332,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Dan Frankel\"}",
       "organization_id": null
+    },
+    {
+      "name": "Joe Webster",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Webster\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

@@ -292,6 +292,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jonathan Fritz\"}",
       "organization_id": null
+    },
+    {
+      "name": "Benjamin Sanchez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

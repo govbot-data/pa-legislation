@@ -82,7 +82,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Scott Martin\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Martin\"}",
       "organization_id": null
     }
   ],
@@ -113,7 +113,7 @@
       "note": "Senate Fiscal Note",
       "links": [
         {
-          "url": "https://www.legis.state.pa.us/WU01/LI/BI/SFN/2025/0/SB0166P0535.pdf",
+          "url": "https://www.palegis.us/WU01/LI/BI/SFN/2025/0/SB0166P0535.pdf",
           "media_type": "application/pdf"
         }
       ],
