@@ -113,7 +113,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joshua Siegel\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joshua Siegel\"}",
       "organization_id": null
     },
     {
@@ -121,7 +121,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Michael Schlossberg\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Michael Schlossberg\"}",
       "organization_id": null
     },
     {
@@ -129,7 +129,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarik Khan\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarik Khan\"}",
       "organization_id": null
     },
     {
@@ -137,7 +137,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jose Giral\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jose Giral\"}",
       "organization_id": null
     },
     {
@@ -145,7 +145,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Benjamin Sanchez\"}",
       "organization_id": null
     },
     {
@@ -153,7 +153,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Andrew Kuzma\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Andrew Kuzma\"}",
       "organization_id": null
     },
     {
@@ -161,7 +161,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Emily Kinkead\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Emily Kinkead\"}",
       "organization_id": null
     },
     {
@@ -169,7 +169,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kyle Donahue\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kyle Donahue\"}",
       "organization_id": null
     },
     {
@@ -177,7 +177,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -185,7 +185,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lisa Borowski\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Lisa Borowski\"}",
       "organization_id": null
     },
     {
@@ -193,7 +193,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"John Inglis Iii\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"John Inglis Iii\"}",
       "organization_id": null
     }
   ],
@@ -236,6 +236,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Amendment A01184",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01184",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01184?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01184?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [],

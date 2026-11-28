@@ -58,7 +58,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Scott Martin\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Martin\"}",
       "organization_id": null
     }
   ],

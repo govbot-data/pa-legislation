@@ -236,6 +236,25 @@
       "classification": ""
     },
     {
+      "note": "House Amendment A01889",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01889",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01889?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01889?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
       "note": "Printer's No. PN2243",
       "links": [
         {
@@ -253,6 +272,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Amendment A01726",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01726",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01726?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01726?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [],

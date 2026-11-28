@@ -267,7 +267,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Judy Ward\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Judy Ward\"}",
       "organization_id": null
     },
     {
@@ -275,7 +275,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Patrick Stefano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Patrick Stefano\"}",
       "organization_id": null
     },
     {
@@ -283,7 +283,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Elder Vogel\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Elder Vogel\"}",
       "organization_id": null
     }
   ],
@@ -326,6 +326,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Amendment A01915",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01915",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01915?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01915?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [

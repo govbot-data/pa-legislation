@@ -352,6 +352,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Amendment A02157",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A02157",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A02157?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A02157?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [

@@ -334,7 +334,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Devlin Robinson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Devlin Robinson\"}",
       "organization_id": null
     },
     {
@@ -342,7 +342,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Picozzi\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Joe Picozzi\"}",
       "organization_id": null
     },
     {
@@ -350,7 +350,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tracy Pennycuick\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Tracy Pennycuick\"}",
       "organization_id": null
     },
     {
@@ -358,7 +358,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Camera Bartolotta\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Camera Bartolotta\"}",
       "organization_id": null
     },
     {
@@ -366,7 +366,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Frank Farry\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Frank Farry\"}",
       "organization_id": null
     },
     {
@@ -374,7 +374,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Steven Santarsiero\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Steven Santarsiero\"}",
       "organization_id": null
     },
     {
@@ -382,7 +382,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nick Pisciottano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Pisciottano\"}",
       "organization_id": null
     }
   ],
@@ -427,6 +427,25 @@
       "classification": ""
     },
     {
+      "note": "House Amendment A04677",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04677",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04677?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04677?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
       "note": "Printer's No. PN1763",
       "links": [
         {
@@ -446,6 +465,120 @@
       "classification": ""
     },
     {
+      "note": "House Amendment A03583",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03583",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03583?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03583?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "House Amendment A03840",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03840",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03840?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03840?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "House Amendment A04529",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04529",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04529?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04529?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "House Amendment A04554",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04554",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04554?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04554?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "House Amendment A04570",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04570",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04570?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04570?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "House Amendment A04576",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04576",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04576?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A04576?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
       "note": "Printer's No. PN1557",
       "links": [
         {
@@ -463,6 +596,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Amendment A03355",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03355",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03355?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03355?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [

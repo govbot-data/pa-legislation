@@ -92,7 +92,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tim Brennan\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tim Brennan\"}",
       "organization_id": null
     },
     {
@@ -100,7 +100,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -108,7 +108,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ben Waxman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ben Waxman\"}",
       "organization_id": null
     },
     {
@@ -116,7 +116,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jim Prokopiak\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jim Prokopiak\"}",
       "organization_id": null
     },
     {
@@ -124,7 +124,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Keith Harris\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Keith Harris\"}",
       "organization_id": null
     },
     {
@@ -132,7 +132,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nikki Rivera\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nikki Rivera\"}",
       "organization_id": null
     },
     {
@@ -140,7 +140,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"G. Roni Green\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G. Roni Green\"}",
       "organization_id": null
     }
   ],

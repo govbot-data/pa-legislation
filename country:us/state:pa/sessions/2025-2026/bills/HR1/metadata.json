@@ -46,7 +46,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joanna Mcclinton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joanna Mcclinton\"}",
       "organization_id": null
     }
   ],

@@ -143,7 +143,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Chris Gebhard\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Chris Gebhard\"}",
       "organization_id": null
     },
     {
@@ -151,7 +151,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Scott Hutchinson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Hutchinson\"}",
       "organization_id": null
     },
     {
@@ -159,7 +159,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tracy Pennycuick\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Tracy Pennycuick\"}",
       "organization_id": null
     },
     {
@@ -167,7 +167,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Rosemary Brown\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rosemary Brown\"}",
       "organization_id": null
     },
     {
@@ -175,7 +175,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Elder Vogel\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Elder Vogel\"}",
       "organization_id": null
     },
     {
@@ -183,7 +183,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Patrick Stefano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Patrick Stefano\"}",
       "organization_id": null
     },
     {
@@ -191,7 +191,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Judy Ward\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Judy Ward\"}",
       "organization_id": null
     }
   ],

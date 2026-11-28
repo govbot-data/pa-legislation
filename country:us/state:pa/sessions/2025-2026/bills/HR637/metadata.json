@@ -46,7 +46,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe Ciresi\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Ciresi\"}",
       "organization_id": null
     },
     {
@@ -54,7 +54,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jason Ortitay\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jason Ortitay\"}",
       "organization_id": null
     },
     {
@@ -62,7 +62,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Arvind Venkat\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Arvind Venkat\"}",
       "organization_id": null
     },
     {
@@ -70,7 +70,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Andrea Verobish\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Andrea Verobish\"}",
       "organization_id": null
     },
     {
@@ -78,7 +78,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lindsay Powell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Lindsay Powell\"}",
       "organization_id": null
     },
     {
@@ -86,7 +86,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Benjamin Sanchez\"}",
       "organization_id": null
     },
     {
@@ -94,7 +94,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Darisha K. Parker\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Darisha K. Parker\"}",
       "organization_id": null
     },
     {
@@ -102,7 +102,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kristine Howard\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kristine Howard\"}",
       "organization_id": null
     },
     {
@@ -110,7 +110,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Melissa Shusterman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Melissa Shusterman\"}",
       "organization_id": null
     },
     {
@@ -118,7 +118,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dan Williams\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dan Williams\"}",
       "organization_id": null
     },
     {
@@ -126,7 +126,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Anthony Bellmon\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Anthony Bellmon\"}",
       "organization_id": null
     },
     {
@@ -134,7 +134,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Johanny Cepeda-Freytiz\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Johanny Cepeda-Freytiz\"}",
       "organization_id": null
     },
     {
@@ -142,7 +142,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -150,7 +150,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ed Neilson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ed Neilson\"}",
       "organization_id": null
     }
   ],

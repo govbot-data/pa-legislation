@@ -68,7 +68,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Tina Pickett\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tina Pickett\"}",
       "organization_id": null
     }
   ],

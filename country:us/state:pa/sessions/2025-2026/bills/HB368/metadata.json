@@ -68,7 +68,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Russ Diamond\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Russ Diamond\"}",
       "organization_id": null
     },
     {
@@ -76,7 +76,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"R. Lee James\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"R. Lee James\"}",
       "organization_id": null
     },
     {
@@ -84,7 +84,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Zimmerman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Zimmerman\"}",
       "organization_id": null
     },
     {
@@ -92,7 +92,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jacob Banta\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jacob Banta\"}",
       "organization_id": null
     },
     {
@@ -100,7 +100,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mark Gillen\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mark Gillen\"}",
       "organization_id": null
     },
     {
@@ -108,7 +108,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carl Metzgar\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carl Metzgar\"}",
       "organization_id": null
     },
     {
@@ -116,7 +116,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mindy Fee\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mindy Fee\"}",
       "organization_id": null
     },
     {
@@ -124,7 +124,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Steven Mentzer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Steven Mentzer\"}",
       "organization_id": null
     },
     {
@@ -132,7 +132,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mike Armanini\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mike Armanini\"}",
       "organization_id": null
     }
   ],

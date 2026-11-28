@@ -57,7 +57,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Brenda Pugh\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brenda Pugh\"}",
       "organization_id": null
     },
     {
@@ -65,7 +65,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jose Giral\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jose Giral\"}",
       "organization_id": null
     },
     {
@@ -73,7 +73,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -81,7 +81,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ben Waxman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ben Waxman\"}",
       "organization_id": null
     },
     {
@@ -89,7 +89,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Danilo Burgos\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Danilo Burgos\"}",
       "organization_id": null
     },
     {
@@ -97,7 +97,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Doyle Heffley\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Doyle Heffley\"}",
       "organization_id": null
     },
     {
@@ -105,7 +105,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jeff Olsommer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeff Olsommer\"}",
       "organization_id": null
     },
     {
@@ -113,7 +113,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nikki Rivera\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nikki Rivera\"}",
       "organization_id": null
     },
     {
@@ -121,7 +121,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joseph Hohenstein\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joseph Hohenstein\"}",
       "organization_id": null
     },
     {
@@ -129,7 +129,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"R. Lee James\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"R. Lee James\"}",
       "organization_id": null
     },
     {
@@ -137,7 +137,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dan Williams\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dan Williams\"}",
       "organization_id": null
     },
     {
@@ -145,7 +145,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Gina Curry\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Gina Curry\"}",
       "organization_id": null
     },
     {
@@ -153,7 +153,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"G. Roni Green\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G. Roni Green\"}",
       "organization_id": null
     }
   ],
@@ -196,6 +196,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Amendment A01011",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01011",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01011?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01011?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [],

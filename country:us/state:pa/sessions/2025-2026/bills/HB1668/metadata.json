@@ -143,7 +143,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Anthony Bellmon\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Anthony Bellmon\"}",
       "organization_id": null
     },
     {
@@ -151,7 +151,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tina Davis\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tina Davis\"}",
       "organization_id": null
     },
     {
@@ -159,7 +159,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jose Giral\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jose Giral\"}",
       "organization_id": null
     },
     {
@@ -167,7 +167,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Sean Dougherty\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Sean Dougherty\"}",
       "organization_id": null
     },
     {
@@ -175,7 +175,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Benjamin Sanchez\"}",
       "organization_id": null
     },
     {
@@ -183,7 +183,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -191,7 +191,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ed Neilson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ed Neilson\"}",
       "organization_id": null
     },
     {
@@ -199,7 +199,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Pat Gallagher\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Pat Gallagher\"}",
       "organization_id": null
     },
     {
@@ -207,7 +207,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"G. Roni Green\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G. Roni Green\"}",
       "organization_id": null
     }
   ],
@@ -231,6 +231,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Amendment A01467",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01467",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01467?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01467?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [

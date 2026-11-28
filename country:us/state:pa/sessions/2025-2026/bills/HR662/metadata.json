@@ -58,7 +58,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jim Haddock\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jim Haddock\"}",
       "organization_id": null
     },
     {
@@ -66,7 +66,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tim Brennan\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tim Brennan\"}",
       "organization_id": null
     },
     {
@@ -74,7 +74,15 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Daniel Deasy\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Daniel Deasy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Pat Gallagher",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Pat Gallagher\"}",
       "organization_id": null
     }
   ],

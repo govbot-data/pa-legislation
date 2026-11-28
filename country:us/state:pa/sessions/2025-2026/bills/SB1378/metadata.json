@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"David Argall\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"David Argall\"}",
       "organization_id": null
     }
   ],

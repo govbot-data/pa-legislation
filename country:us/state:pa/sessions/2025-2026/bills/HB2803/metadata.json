@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eddie Pashinski\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Eddie Pashinski\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Robert Merski\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Robert Merski\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Pat Gallagher\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Pat Gallagher\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nikki Rivera\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nikki Rivera\"}",
       "organization_id": null
     }
   ],

@@ -139,7 +139,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Brandon Markosek\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brandon Markosek\"}",
       "organization_id": null
     },
     {
@@ -147,7 +147,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -155,7 +155,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ben Waxman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ben Waxman\"}",
       "organization_id": null
     },
     {
@@ -163,7 +163,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jose Giral\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jose Giral\"}",
       "organization_id": null
     },
     {
@@ -171,7 +171,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Andrew Kuzma\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Andrew Kuzma\"}",
       "organization_id": null
     },
     {
@@ -179,7 +179,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Malcolm Kenyatta\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Malcolm Kenyatta\"}",
       "organization_id": null
     },
     {
@@ -187,7 +187,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Benjamin Sanchez\"}",
       "organization_id": null
     },
     {
@@ -195,7 +195,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Danilo Burgos\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Danilo Burgos\"}",
       "organization_id": null
     },
     {
@@ -203,7 +203,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Kazeem\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Kazeem\"}",
       "organization_id": null
     },
     {
@@ -211,7 +211,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Maureen Madden\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Maureen Madden\"}",
       "organization_id": null
     },
     {
@@ -219,7 +219,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Steven Malagari\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Steven Malagari\"}",
       "organization_id": null
     },
     {
@@ -227,7 +227,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kyle Donahue\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kyle Donahue\"}",
       "organization_id": null
     },
     {
@@ -235,7 +235,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Emily Kinkead\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Emily Kinkead\"}",
       "organization_id": null
     },
     {
@@ -243,7 +243,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Ciresi\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Ciresi\"}",
       "organization_id": null
     },
     {
@@ -251,7 +251,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Daniel Deasy\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Daniel Deasy\"}",
       "organization_id": null
     },
     {
@@ -259,7 +259,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Sean Dougherty\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Sean Dougherty\"}",
       "organization_id": null
     },
     {
@@ -267,7 +267,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mandy Steele\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mandy Steele\"}",
       "organization_id": null
     },
     {
@@ -275,7 +275,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Michael Schlossberg\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Michael Schlossberg\"}",
       "organization_id": null
     },
     {
@@ -283,7 +283,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"John Inglis Iii\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"John Inglis Iii\"}",
       "organization_id": null
     },
     {
@@ -291,7 +291,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Webster\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Webster\"}",
       "organization_id": null
     },
     {
@@ -299,7 +299,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Keith Harris\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Keith Harris\"}",
       "organization_id": null
     },
     {
@@ -307,7 +307,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tina Davis\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tina Davis\"}",
       "organization_id": null
     },
     {
@@ -315,7 +315,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarik Khan\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarik Khan\"}",
       "organization_id": null
     },
     {
@@ -323,7 +323,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jacklyn Rusnock\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jacklyn Rusnock\"}",
       "organization_id": null
     }
   ],
@@ -366,6 +366,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Amendment A00593",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00593",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00593?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00593?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [

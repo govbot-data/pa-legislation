@@ -189,7 +189,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lisa Borowski\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Lisa Borowski\"}",
       "organization_id": null
     },
     {
@@ -197,7 +197,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Paul Takac\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Paul Takac\"}",
       "organization_id": null
     },
     {
@@ -205,7 +205,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarik Khan\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarik Khan\"}",
       "organization_id": null
     },
     {
@@ -213,7 +213,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Heather Boyd\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Heather Boyd\"}",
       "organization_id": null
     },
     {
@@ -221,7 +221,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jennifer O'Mara\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jennifer O'Mara\"}",
       "organization_id": null
     },
     {
@@ -229,7 +229,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Leanne Krueger\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Leanne Krueger\"}",
       "organization_id": null
     },
     {
@@ -237,7 +237,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Gina Curry\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Gina Curry\"}",
       "organization_id": null
     },
     {
@@ -245,7 +245,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Kazeem\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Kazeem\"}",
       "organization_id": null
     },
     {
@@ -253,7 +253,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Delloso\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Delloso\"}",
       "organization_id": null
     },
     {
@@ -261,7 +261,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Regina G. Young\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Regina G. Young\"}",
       "organization_id": null
     },
     {
@@ -269,7 +269,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -277,7 +277,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jose Giral\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jose Giral\"}",
       "organization_id": null
     },
     {
@@ -285,7 +285,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Elizabeth Fiedler\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Elizabeth Fiedler\"}",
       "organization_id": null
     },
     {
@@ -293,7 +293,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Benjamin Sanchez\"}",
       "organization_id": null
     },
     {
@@ -301,7 +301,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Robert Freeman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Robert Freeman\"}",
       "organization_id": null
     },
     {
@@ -309,7 +309,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarah Probst\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarah Probst\"}",
       "organization_id": null
     },
     {
@@ -317,7 +317,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joseph Hohenstein\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joseph Hohenstein\"}",
       "organization_id": null
     },
     {
@@ -325,7 +325,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kyle Donahue\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kyle Donahue\"}",
       "organization_id": null
     },
     {
@@ -333,7 +333,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Michael Schlossberg\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Michael Schlossberg\"}",
       "organization_id": null
     },
     {
@@ -341,7 +341,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jim Prokopiak\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jim Prokopiak\"}",
       "organization_id": null
     },
     {
@@ -349,7 +349,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Johanny Cepeda-Freytiz\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Johanny Cepeda-Freytiz\"}",
       "organization_id": null
     },
     {
@@ -357,7 +357,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Melissa Cerrato\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Melissa Cerrato\"}",
       "organization_id": null
     },
     {
@@ -365,7 +365,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ben Waxman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ben Waxman\"}",
       "organization_id": null
     },
     {
@@ -373,7 +373,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mary Jo Daley\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mary Jo Daley\"}",
       "organization_id": null
     },
     {
@@ -381,7 +381,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Ciresi\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Ciresi\"}",
       "organization_id": null
     },
     {
@@ -389,7 +389,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Malcolm Kenyatta\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Malcolm Kenyatta\"}",
       "organization_id": null
     },
     {
@@ -397,7 +397,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dan Frankel\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dan Frankel\"}",
       "organization_id": null
     },
     {
@@ -405,7 +405,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"G. Roni Green\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"G. Roni Green\"}",
       "organization_id": null
     },
     {
@@ -413,7 +413,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Webster\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Webster\"}",
       "organization_id": null
     },
     {
@@ -421,7 +421,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Bridget Kosierowski\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Bridget Kosierowski\"}",
       "organization_id": null
     },
     {
@@ -429,7 +429,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Liz Hanbidge\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Liz Hanbidge\"}",
       "organization_id": null
     },
     {
@@ -437,7 +437,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dave Madsen\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dave Madsen\"}",
       "organization_id": null
     }
   ],
@@ -482,6 +482,25 @@
       "classification": ""
     },
     {
+      "note": "Senate Amendment A03922",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03922",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03922?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A03922?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
       "note": "Printer's No. PN1821",
       "links": [
         {
@@ -501,6 +520,82 @@
       "classification": ""
     },
     {
+      "note": "House Amendment A00892",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00892",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00892?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00892?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "House Amendment A00896",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00896",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00896?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00896?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "House Amendment A00907",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00907",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00907?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00907?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "House Amendment A00914",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00914",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00914?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00914?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
       "note": "Printer's No. PN1696",
       "links": [
         {
@@ -518,6 +613,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Amendment A00836",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00836",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00836?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A00836?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [

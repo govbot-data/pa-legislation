@@ -88,7 +88,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Chris Gebhard\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Chris Gebhard\"}",
       "organization_id": null
     },
     {
@@ -96,7 +96,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Cris Dush\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Cris Dush\"}",
       "organization_id": null
     },
     {
@@ -104,7 +104,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Doug Mastriano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Doug Mastriano\"}",
       "organization_id": null
     },
     {
@@ -112,7 +112,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Scott Hutchinson\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Hutchinson\"}",
       "organization_id": null
     },
     {
@@ -120,7 +120,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Patrick Stefano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Patrick Stefano\"}",
       "organization_id": null
     },
     {
@@ -128,7 +128,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Scott Martin\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Martin\"}",
       "organization_id": null
     },
     {
@@ -136,7 +136,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Judy Ward\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Judy Ward\"}",
       "organization_id": null
     },
     {
@@ -144,7 +144,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Elder Vogel\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Elder Vogel\"}",
       "organization_id": null
     },
     {
@@ -152,7 +152,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dawn Keefer\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Dawn Keefer\"}",
       "organization_id": null
     }
   ],

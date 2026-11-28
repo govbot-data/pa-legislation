@@ -26,16 +26,6 @@
       "_processing": {
         "log_file_created": "2026-10-24T09:47:47Z"
       }
-    },
-    {
-      "description": "Senate concurred in House amendments",
-      "date": "2026-10-20T04:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-10-24T09:47:47Z"
-      }
     }
   ],
   "sponsorships": [
@@ -44,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Frank Farry\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Frank Farry\"}",
       "organization_id": null
     },
     {
@@ -52,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Scott Martin\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Martin\"}",
       "organization_id": null
     },
     {
@@ -60,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carolyn Comitta\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Carolyn Comitta\"}",
       "organization_id": null
     },
     {
@@ -68,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Elder Vogel\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Elder Vogel\"}",
       "organization_id": null
     },
     {
@@ -76,7 +66,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Patrick Stefano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Patrick Stefano\"}",
       "organization_id": null
     },
     {
@@ -84,7 +74,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Rosemary Brown\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rosemary Brown\"}",
       "organization_id": null
     },
     {
@@ -92,7 +82,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Lynda Schlegel Culver\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lynda Schlegel Culver\"}",
       "organization_id": null
     }
   ],

@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jack Rader\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jack Rader\"}",
       "organization_id": null
     }
   ],

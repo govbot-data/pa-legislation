@@ -56,7 +56,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe Webster\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Webster\"}",
       "organization_id": null
     },
     {
@@ -64,7 +64,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jim Haddock\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jim Haddock\"}",
       "organization_id": null
     },
     {
@@ -72,7 +72,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kristine Howard\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kristine Howard\"}",
       "organization_id": null
     },
     {
@@ -80,7 +80,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jared Solomon\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jared Solomon\"}",
       "organization_id": null
     },
     {
@@ -88,7 +88,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -96,7 +96,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Benjamin Sanchez\"}",
       "organization_id": null
     },
     {
@@ -104,7 +104,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Maureen Madden\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Maureen Madden\"}",
       "organization_id": null
     },
     {
@@ -112,7 +112,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ed Neilson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ed Neilson\"}",
       "organization_id": null
     },
     {
@@ -120,7 +120,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Melissa Cerrato\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Melissa Cerrato\"}",
       "organization_id": null
     },
     {
@@ -128,7 +128,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mark Gillen\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mark Gillen\"}",
       "organization_id": null
     }
   ],

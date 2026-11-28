@@ -92,7 +92,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Brenda Pugh\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brenda Pugh\"}",
       "organization_id": null
     },
     {
@@ -100,7 +100,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Alec Ryncavage\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Alec Ryncavage\"}",
       "organization_id": null
     },
     {
@@ -108,7 +108,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dane Watro\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dane Watro\"}",
       "organization_id": null
     },
     {
@@ -116,7 +116,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Rowe\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Rowe\"}",
       "organization_id": null
     },
     {
@@ -124,7 +124,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jamie Walsh\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jamie Walsh\"}",
       "organization_id": null
     }
   ],

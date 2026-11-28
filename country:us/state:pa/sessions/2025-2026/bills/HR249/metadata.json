@@ -56,7 +56,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Kathy Rapp\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kathy Rapp\"}",
       "organization_id": null
     },
     {
@@ -64,7 +64,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Zimmerman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Zimmerman\"}",
       "organization_id": null
     },
     {
@@ -72,7 +72,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Rob Kauffman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Rob Kauffman\"}",
       "organization_id": null
     },
     {
@@ -80,7 +80,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Martin Causer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Martin Causer\"}",
       "organization_id": null
     },
     {
@@ -88,7 +88,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Rowe\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Rowe\"}",
       "organization_id": null
     },
     {
@@ -96,7 +96,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Arvind Venkat\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Arvind Venkat\"}",
       "organization_id": null
     },
     {
@@ -104,7 +104,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ed Neilson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ed Neilson\"}",
       "organization_id": null
     },
     {
@@ -112,7 +112,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nikki Rivera\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nikki Rivera\"}",
       "organization_id": null
     },
     {
@@ -120,7 +120,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Pat Gallagher\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Pat Gallagher\"}",
       "organization_id": null
     }
   ],

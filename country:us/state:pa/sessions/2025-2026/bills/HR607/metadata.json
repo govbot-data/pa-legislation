@@ -38,6 +38,18 @@
       "_processing": {
         "log_file_created": "2026-10-24T09:47:47Z"
       }
+    },
+    {
+      "description": "Adopted",
+      "date": "2026-11-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T13:51:45Z"
+      }
     }
   ],
   "sponsorships": [
@@ -46,7 +58,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Benjamin Sanchez\"}",
       "organization_id": null
     },
     {
@@ -54,7 +66,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Keith Greiner\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Keith Greiner\"}",
       "organization_id": null
     },
     {
@@ -62,7 +74,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tina Pickett\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tina Pickett\"}",
       "organization_id": null
     },
     {
@@ -70,7 +82,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Manuel Guzman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Manuel Guzman\"}",
       "organization_id": null
     },
     {
@@ -78,7 +90,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dallas Kephart\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dallas Kephart\"}",
       "organization_id": null
     },
     {
@@ -86,7 +98,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Arvind Venkat\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Arvind Venkat\"}",
       "organization_id": null
     },
     {
@@ -94,7 +106,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nancy Guenst\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nancy Guenst\"}",
       "organization_id": null
     },
     {
@@ -102,7 +114,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tarah Probst\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tarah Probst\"}",
       "organization_id": null
     },
     {
@@ -110,7 +122,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -118,7 +130,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Sean Dougherty\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Sean Dougherty\"}",
       "organization_id": null
     },
     {
@@ -126,7 +138,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Johanny Cepeda-Freytiz\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Johanny Cepeda-Freytiz\"}",
       "organization_id": null
     },
     {
@@ -134,7 +146,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Daniel Deasy\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Daniel Deasy\"}",
       "organization_id": null
     },
     {
@@ -142,7 +154,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Mcandrew\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Mcandrew\"}",
       "organization_id": null
     },
     {
@@ -150,7 +162,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Hamm\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Hamm\"}",
       "organization_id": null
     },
     {
@@ -158,7 +170,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Pat Gallagher\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Pat Gallagher\"}",
       "organization_id": null
     },
     {
@@ -166,7 +178,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jill Cooper\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jill Cooper\"}",
       "organization_id": null
     },
     {
@@ -174,7 +186,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Steven Malagari\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Steven Malagari\"}",
       "organization_id": null
     },
     {
@@ -182,7 +194,15 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Zimmerman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Zimmerman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jeremy Shaffer",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeremy Shaffer\"}",
       "organization_id": null
     }
   ],
@@ -216,6 +236,10 @@
       "note": ""
     },
     {
+      "url": "https://www.palegis.us/house/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=1622",
+      "note": ""
+    },
+    {
       "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=2984&sessYr=2025&sessInd=0",
       "note": ""
     }
@@ -228,7 +252,7 @@
     "division_id": "ocd-division/country:us/state:pa"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-24T09:47:47Z",
+    "logs_latest_update": "2026-11-28T13:51:45Z",
     "text_extraction_latest_update": "2026-10-24T10:00:54.947273Z"
   }
 }

@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Catherine Wallen\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Catherine Wallen\"}",
       "organization_id": null
     }
   ],

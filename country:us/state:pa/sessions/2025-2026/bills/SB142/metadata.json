@@ -68,7 +68,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Camera Bartolotta\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Camera Bartolotta\"}",
       "organization_id": null
     },
     {
@@ -76,7 +76,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jay Costa\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Jay Costa\"}",
       "organization_id": null
     },
     {
@@ -84,7 +84,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Timothy Kearney\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Timothy Kearney\"}",
       "organization_id": null
     },
     {
@@ -92,7 +92,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"John Kane\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"John Kane\"}",
       "organization_id": null
     },
     {
@@ -100,7 +100,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Christine Tartaglione\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Christine Tartaglione\"}",
       "organization_id": null
     },
     {
@@ -108,7 +108,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nick Pisciottano\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Pisciottano\"}",
       "organization_id": null
     }
   ],

@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Manuel Guzman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Manuel Guzman\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Carol Hill-Evans\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Carol Hill-Evans\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kyle Donahue\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kyle Donahue\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Aerion Abney\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Aerion Abney\"}",
       "organization_id": null
     }
   ],

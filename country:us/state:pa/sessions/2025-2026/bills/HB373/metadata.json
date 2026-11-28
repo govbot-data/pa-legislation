@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Louis Schmitt\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Louis Schmitt\"}",
       "organization_id": null
     }
   ],

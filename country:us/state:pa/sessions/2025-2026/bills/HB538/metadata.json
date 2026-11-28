@@ -230,7 +230,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Robert Leadbeter\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Robert Leadbeter\"}",
       "organization_id": null
     },
     {
@@ -238,7 +238,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Hamm\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Hamm\"}",
       "organization_id": null
     },
     {
@@ -246,7 +246,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joanne Stehr\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joanne Stehr\"}",
       "organization_id": null
     },
     {
@@ -254,7 +254,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Rob Kauffman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Rob Kauffman\"}",
       "organization_id": null
     },
     {
@@ -262,7 +262,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Marla Brown\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Marla Brown\"}",
       "organization_id": null
     },
     {
@@ -270,7 +270,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Thomas Kutz\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Thomas Kutz\"}",
       "organization_id": null
     },
     {
@@ -278,7 +278,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Zimmerman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Zimmerman\"}",
       "organization_id": null
     },
     {
@@ -286,7 +286,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Wendy Fink\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Wendy Fink\"}",
       "organization_id": null
     },
     {
@@ -294,7 +294,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tom Jones\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tom Jones\"}",
       "organization_id": null
     },
     {
@@ -302,7 +302,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Brenda Pugh\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brenda Pugh\"}",
       "organization_id": null
     },
     {
@@ -310,7 +310,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kristin Marcell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kristin Marcell\"}",
       "organization_id": null
     },
     {
@@ -318,7 +318,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Donna Scheuren\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Donna Scheuren\"}",
       "organization_id": null
     },
     {
@@ -326,7 +326,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jeremy Shaffer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeremy Shaffer\"}",
       "organization_id": null
     }
   ],
@@ -371,6 +371,25 @@
       "classification": ""
     },
     {
+      "note": "Senate Amendment A01565",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01565",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01565?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01565?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
       "note": "Printer's No. PN0531",
       "links": [
         {
@@ -388,6 +407,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Amendment A01154",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01154",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01154?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01154?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [

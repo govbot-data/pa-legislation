@@ -70,7 +70,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jacob Banta\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jacob Banta\"}",
       "organization_id": null
     },
     {
@@ -78,7 +78,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Donna Scheuren\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Donna Scheuren\"}",
       "organization_id": null
     },
     {
@@ -86,7 +86,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tina Pickett\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tina Pickett\"}",
       "organization_id": null
     },
     {
@@ -94,7 +94,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Nancy Guenst\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Nancy Guenst\"}",
       "organization_id": null
     },
     {
@@ -102,7 +102,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Milou Mackenzie\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Milou Mackenzie\"}",
       "organization_id": null
     },
     {
@@ -110,7 +110,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Hamm\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Hamm\"}",
       "organization_id": null
     },
     {
@@ -118,7 +118,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Craig Staats\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Craig Staats\"}",
       "organization_id": null
     },
     {
@@ -126,7 +126,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Chris Pielli\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Chris Pielli\"}",
       "organization_id": null
     },
     {
@@ -134,7 +134,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Kathy Rapp\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Kathy Rapp\"}",
       "organization_id": null
     },
     {
@@ -142,7 +142,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Scott Barger\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Scott Barger\"}",
       "organization_id": null
     },
     {
@@ -150,7 +150,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ann Flood\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ann Flood\"}",
       "organization_id": null
     },
     {
@@ -158,7 +158,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Rowe\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Rowe\"}",
       "organization_id": null
     },
     {
@@ -166,7 +166,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Ciresi\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Ciresi\"}",
       "organization_id": null
     },
     {
@@ -174,7 +174,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mark Gillen\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mark Gillen\"}",
       "organization_id": null
     },
     {
@@ -182,7 +182,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Dane Watro\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Dane Watro\"}",
       "organization_id": null
     },
     {
@@ -190,7 +190,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Charity Krupa\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Charity Krupa\"}",
       "organization_id": null
     }
   ],

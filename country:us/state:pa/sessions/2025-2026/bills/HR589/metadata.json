@@ -58,7 +58,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joanna Mcclinton\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joanna Mcclinton\"}",
       "organization_id": null
     },
     {
@@ -66,7 +66,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Matthew Bradford\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Matthew Bradford\"}",
       "organization_id": null
     },
     {
@@ -74,7 +74,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jesse Topper\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jesse Topper\"}",
       "organization_id": null
     },
     {
@@ -82,7 +82,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jeremy Shaffer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jeremy Shaffer\"}",
       "organization_id": null
     },
     {
@@ -90,7 +90,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tim Briggs\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tim Briggs\"}",
       "organization_id": null
     }
   ],

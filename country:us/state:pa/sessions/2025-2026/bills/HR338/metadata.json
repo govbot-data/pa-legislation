@@ -46,7 +46,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"David Maloney\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Maloney\"}",
       "organization_id": null
     },
     {
@@ -54,7 +54,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Donna Scheuren\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Donna Scheuren\"}",
       "organization_id": null
     },
     {
@@ -62,7 +62,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Bud Cook\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Bud Cook\"}",
       "organization_id": null
     },
     {
@@ -70,7 +70,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joseph D'Orsie\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joseph D'Orsie\"}",
       "organization_id": null
     },
     {
@@ -78,7 +78,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Mark Gillen\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mark Gillen\"}",
       "organization_id": null
     },
     {
@@ -86,7 +86,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"R. Lee James\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"R. Lee James\"}",
       "organization_id": null
     },
     {
@@ -94,7 +94,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Abby Major\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Abby Major\"}",
       "organization_id": null
     },
     {
@@ -102,7 +102,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Brian Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brian Smith\"}",
       "organization_id": null
     },
     {
@@ -110,7 +110,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Andrew Kuzma\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Andrew Kuzma\"}",
       "organization_id": null
     },
     {
@@ -118,7 +118,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Timothy J. O'Neal\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Timothy J. O'Neal\"}",
       "organization_id": null
     },
     {
@@ -126,7 +126,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Ed Neilson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Ed Neilson\"}",
       "organization_id": null
     },
     {
@@ -134,7 +134,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Rob Kauffman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Rob Kauffman\"}",
       "organization_id": null
     },
     {
@@ -142,7 +142,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Tina Pickett\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Tina Pickett\"}",
       "organization_id": null
     },
     {
@@ -150,7 +150,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Louis Schmitt\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Louis Schmitt\"}",
       "organization_id": null
     },
     {
@@ -158,7 +158,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Brad Roae\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brad Roae\"}",
       "organization_id": null
     },
     {
@@ -166,7 +166,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Craig Staats\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Craig Staats\"}",
       "organization_id": null
     },
     {
@@ -174,7 +174,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Delloso\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Delloso\"}",
       "organization_id": null
     },
     {
@@ -182,7 +182,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Chris Pielli\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Chris Pielli\"}",
       "organization_id": null
     },
     {
@@ -190,7 +190,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Marc Anderson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Marc Anderson\"}",
       "organization_id": null
     },
     {
@@ -198,7 +198,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Jill Cooper\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jill Cooper\"}",
       "organization_id": null
     },
     {
@@ -206,7 +206,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Benjamin Sanchez\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Benjamin Sanchez\"}",
       "organization_id": null
     }
   ],

@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Bud Cook\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Bud Cook\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Maloney\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Maloney\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Marc Anderson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Marc Anderson\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Charity Krupa\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Charity Krupa\"}",
       "organization_id": null
     }
   ],

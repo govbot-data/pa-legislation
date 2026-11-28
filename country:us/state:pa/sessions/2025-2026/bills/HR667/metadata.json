@@ -46,7 +46,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Zachary Mako\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Zachary Mako\"}",
       "organization_id": null
     }
   ],

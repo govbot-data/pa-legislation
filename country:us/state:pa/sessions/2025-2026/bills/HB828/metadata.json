@@ -93,7 +93,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Mindy Fee\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Mindy Fee\"}",
       "organization_id": null
     },
     {
@@ -101,7 +101,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Rowe\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Rowe\"}",
       "organization_id": null
     },
     {
@@ -109,7 +109,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Craig Staats\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Craig Staats\"}",
       "organization_id": null
     },
     {
@@ -117,7 +117,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Marla Brown\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Marla Brown\"}",
       "organization_id": null
     },
     {
@@ -125,7 +125,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Brian Smith\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Brian Smith\"}",
       "organization_id": null
     },
     {
@@ -133,7 +133,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Steven Mentzer\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Steven Mentzer\"}",
       "organization_id": null
     }
   ],
@@ -176,6 +176,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "House Amendment A01488",
+      "links": [
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01488",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01488?txtType=HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.palegis.us/legislation/amendments/text/2025/0/A01488?txtType=DOC",
+          "media_type": "application/msword"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
     }
   ],
   "documents": [],

@@ -84,6 +84,14 @@
       "primary": false,
       "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Martin\"}",
       "organization_id": null
+    },
+    {
+      "name": "Judy Ward",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Judy Ward\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

@@ -46,7 +46,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Lindsay Powell\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Lindsay Powell\"}",
       "organization_id": null
     }
   ],

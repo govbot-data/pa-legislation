@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Eric Nelson\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Eric Nelson\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Rowe\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Rowe\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Andrea Verobish\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Andrea Verobish\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Catherine Wallen\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Catherine Wallen\"}",
       "organization_id": null
     }
   ],

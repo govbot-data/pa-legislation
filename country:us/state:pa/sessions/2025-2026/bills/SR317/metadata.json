@@ -35,7 +35,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Chris Gebhard\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Chris Gebhard\"}",
       "organization_id": null
     },
     {
@@ -43,7 +43,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Judith Schwank\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Judith Schwank\"}",
       "organization_id": null
     }
   ],

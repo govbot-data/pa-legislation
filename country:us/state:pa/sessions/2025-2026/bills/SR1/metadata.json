@@ -59,7 +59,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe Pittman\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Joe Pittman\"}",
       "organization_id": null
     }
   ],

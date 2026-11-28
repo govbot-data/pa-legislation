@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Barbara Gleim\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Barbara Gleim\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Hamm\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Hamm\"}",
       "organization_id": null
     },
     {
@@ -50,7 +50,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"David Zimmerman\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"David Zimmerman\"}",
       "organization_id": null
     },
     {
@@ -58,7 +58,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Wendy Fink\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Wendy Fink\"}",
       "organization_id": null
     }
   ],

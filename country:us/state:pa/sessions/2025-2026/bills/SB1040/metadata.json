@@ -95,7 +95,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Kim Ward\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Kim Ward\"}",
       "organization_id": null
     },
     {
@@ -103,7 +103,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Joe Pittman\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Joe Pittman\"}",
       "organization_id": null
     },
     {
@@ -111,7 +111,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Scott Martin\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Scott Martin\"}",
       "organization_id": null
     },
     {
@@ -119,7 +119,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Wayne Langerholc\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Wayne Langerholc\"}",
       "organization_id": null
     }
   ],

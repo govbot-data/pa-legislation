@@ -38,6 +38,18 @@
       "_processing": {
         "log_file_created": "2026-10-24T09:47:46Z"
       }
+    },
+    {
+      "description": "Adopted",
+      "date": "2026-11-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T13:51:46Z"
+      }
     }
   ],
   "sponsorships": [
@@ -88,6 +100,10 @@
       "note": ""
     },
     {
+      "url": "https://www.palegis.us/senate/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=620",
+      "note": ""
+    },
+    {
       "url": "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=9&rollcallid=1171&sessYr=2025&sessInd=0",
       "note": ""
     }
@@ -100,7 +116,7 @@
     "division_id": "ocd-division/country:us/state:pa"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-24T09:47:46Z",
+    "logs_latest_update": "2026-11-28T13:51:46Z",
     "text_extraction_latest_update": "2026-10-24T09:57:28.064401Z"
   }
 }

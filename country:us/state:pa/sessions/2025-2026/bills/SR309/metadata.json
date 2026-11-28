@@ -45,7 +45,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Nikil Saval\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nikil Saval\"}",
       "organization_id": null
     }
   ],

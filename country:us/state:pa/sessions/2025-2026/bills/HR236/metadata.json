@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jesse Topper\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jesse Topper\"}",
       "organization_id": null
     },
     {
@@ -42,7 +42,7 @@
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Craig Williams\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Craig Williams\"}",
       "organization_id": null
     }
   ],

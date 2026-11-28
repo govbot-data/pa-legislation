@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Jim Rigby\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jim Rigby\"}",
       "organization_id": null
     }
   ],

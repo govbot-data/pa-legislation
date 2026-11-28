@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Torren Ecker\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Torren Ecker\"}",
       "organization_id": null
     }
   ],

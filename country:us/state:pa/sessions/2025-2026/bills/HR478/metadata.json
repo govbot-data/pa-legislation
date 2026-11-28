@@ -34,7 +34,7 @@
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Joe Kerwin\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Joe Kerwin\"}",
       "organization_id": null
     }
   ],
