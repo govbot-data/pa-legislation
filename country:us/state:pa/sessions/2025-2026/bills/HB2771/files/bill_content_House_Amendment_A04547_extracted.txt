@@ -1,0 +1,8 @@
+Title: Amendment 4547 to House Bill 2771 P.N. 4000, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04547
+Media Type: text/html
+
+================================================================================
+
+Amendment 4547 to House Bill 2771 P.N. 4000, Regular Session 2025-2026 H2771B4000A04547 DMS:JMT 10/06/26 #90 A04547AMENDMENTS TO HOUSE BILL NO. 2771Sponsor: REPRESENTATIVE PUGHPrinter's No. 4000Amend Bill, page 18, by inserting between lines 26 and 27(e) Deletion.--The deletion of captured data shall include a complete and permanent deletion of all captured data including captured data stored within:(1) primary storage;(2) an online cloud;(3) backup files;(4) caches;(5) archive files;(6) disaster recovery files;(7) test environments; and(8) temporary environments.Amend Bill, page 18, line 27, by striking out "(E)" and inserting (f) 2026/90DMS/HB2771A04547 - 1 -123456789101112131415 See A04547 in the context of HB2771

@@ -1,0 +1,8 @@
+Title: Amendment 4551 to House Bill 2771 P.N. 4000, Regular Session 2025-2026 
+Official Title: 
+Source: versions - House Amendment A04551
+Media Type: text/html
+
+================================================================================
+
+Amendment 4551 to House Bill 2771 P.N. 4000, Regular Session 2025-2026 H2771B4000A04551 MAB:JMT 10/06/26 #90 A04551AMENDMENTS TO HOUSE BILL NO. 2771Sponsor: REPRESENTATIVE PUGHPrinter's No. 4000Amend Bill, page 20, by inserting between lines 27 and 28(d) Methods for sharing of captured data.--The sharing of data permitted under subsection (a)(1)(i) and (ii) shall utilize minimum requirements for the secure sharing of captured data, including end-to-end encryption.2026/90MAB/HB2771A04551 - 1 -12345 See A04551 in the context of HB2771

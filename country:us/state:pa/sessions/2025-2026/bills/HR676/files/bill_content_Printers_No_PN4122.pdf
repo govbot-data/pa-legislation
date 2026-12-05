@@ -1,0 +1,39 @@
+
+		<html>
+		<head>
+			<title>Bill Text</title>
+			<style>
+				BODY
+				{
+					text-align: center;
+					font: 18pt Verdana;
+					font-weight: bold;
+				}
+			</style>
+			
+			
+			
+				<meta name="IntroducedDate" content="Nov.&#160;10,&#160;2026"></meta>
+				<meta name="LastActionDate" content="2026-11-10"></meta>
+				<meta name="LastAction" content="Referred to Session Calendar, Nov.&#160;10,&#160;2026 "></meta>
+				<meta name="PrimeSponsor" content="BRADFORD"></meta>
+				<meta name="SponsorBody" content="Representative"></meta>					
+				
+				
+					<meta name="HouseBill" content="2HR0676P4122"></meta>
+					<meta name="SenateBill" content="4HR0676P4122"></meta>
+				
+		</head>
+		<body>
+		
+		<br>
+		Regular Session 2025-2026 
+		<br/>
+		House Resolution 676 Printer's Number 4122
+		<br><br>
+		
+		<div style="font-size: 12pt;">Text is being revised.</div>
+		
+		</body>
+		</html>
+		
